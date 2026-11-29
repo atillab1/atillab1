@@ -5,7 +5,7 @@
 
 <a id="leds"></a>
 
-<p><a href="https://github.com/atillab1#leds"><img src="https://atillabasut.com/led/board.svg" width="40%" alt="A 2x16 LCD showing GPIOD ODR and the last LED command"></a><a href="https://atillabasut.com/led/2"><img src="https://atillabasut.com/led/2.svg" width="14.9%" alt="LED2, click to switch it"></a><a href="https://atillabasut.com/led/4"><img src="https://atillabasut.com/led/4.svg" width="14.9%" alt="LED4, click to switch it"></a><a href="https://atillabasut.com/led/3"><img src="https://atillabasut.com/led/3.svg" width="14.9%" alt="LED3, click to switch it"></a><a href="https://atillabasut.com/led/1"><img src="https://atillabasut.com/led/1.svg" width="14.9%" alt="LED1, click to switch it"></a></p>
+<p><a href="https://github.com/atillab1#user-content-leds"><img src="https://atillabasut.com/led/board.svg" width="40%" alt="A 2x16 LCD showing GPIOD ODR and the last LED command"></a><a href="https://atillabasut.com/led/2"><img src="https://atillabasut.com/led/2.svg" width="14.9%" alt="LED2, click to switch it"></a><a href="https://atillabasut.com/led/4"><img src="https://atillabasut.com/led/4.svg" width="14.9%" alt="LED4, click to switch it"></a><a href="https://atillabasut.com/led/3"><img src="https://atillabasut.com/led/3.svg" width="14.9%" alt="LED3, click to switch it"></a><a href="https://atillabasut.com/led/1"><img src="https://atillabasut.com/led/1.svg" width="14.9%" alt="LED1, click to switch it"></a></p>
 
 **Click an LED.** Everyone sees the same board, and the LCD shows `GPIOD->ODR`. The commands look like the `LED2=1` lines my [UART firmware](https://github.com/atillab1/stm32f407-custom-drivers/tree/main/STM_Project_001) reads. It is a drawing, not live hardware.
 
