@@ -1,9 +1,9 @@
+<a id="leds"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/uart-dark.svg">
   <img alt="A UART waveform at 115200 baud, 8N1. The bytes spell ATILLA BASUT, then CR and LF." src="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/uart-light.svg" width="100%">
 </picture>
-
-<a id="leds"></a>
 
 <p><a href="https://github.com/atillab1#user-content-leds"><img src="https://atillabasut.com/led/board.svg" width="40%" alt="A 2x16 LCD showing GPIOD ODR and the last LED command"></a><a href="https://atillabasut.com/led/2"><img src="https://atillabasut.com/led/2.svg" width="14.9%" alt="LED2, click to switch it"></a><a href="https://atillabasut.com/led/4"><img src="https://atillabasut.com/led/4.svg" width="14.9%" alt="LED4, click to switch it"></a><a href="https://atillabasut.com/led/3"><img src="https://atillabasut.com/led/3.svg" width="14.9%" alt="LED3, click to switch it"></a><a href="https://atillabasut.com/led/1"><img src="https://atillabasut.com/led/1.svg" width="14.9%" alt="LED1, click to switch it"></a></p>
 
