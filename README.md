@@ -7,34 +7,14 @@
 
 <p><a href="https://github.com/atillab1#user-content-leds"><img src="https://atillabasut.com/led/board.svg" width="40%" alt="A 2x16 LCD showing GPIOD ODR and the last LED command"></a><a href="https://atillabasut.com/led/2"><img src="https://atillabasut.com/led/2.svg" width="14.9%" alt="LED2, click to switch it"></a><a href="https://atillabasut.com/led/4"><img src="https://atillabasut.com/led/4.svg" width="14.9%" alt="LED4, click to switch it"></a><a href="https://atillabasut.com/led/3"><img src="https://atillabasut.com/led/3.svg" width="14.9%" alt="LED3, click to switch it"></a><a href="https://atillabasut.com/led/1"><img src="https://atillabasut.com/led/1.svg" width="14.9%" alt="LED1, click to switch it"></a></p>
 
-**Click an LED.** Everyone sees the same board, and the LCD shows `GPIOD->ODR`. The commands look like the `LED2=1` lines my [UART firmware](https://github.com/atillab1/stm32f407-custom-drivers/tree/main/STM_Project_001) reads. It is a drawing, not live hardware.
+**Click an LED** on the simulated board.
 
 <p><a href="mailto:atillabasut0@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch1-dark.svg"><img src="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch1-light.svg" width="24.9%" alt="Email"></picture></a><a href="https://www.linkedin.com/in/atilla-basut-8b0258296"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch2-dark.svg"><img src="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch2-light.svg" width="24.9%" alt="LinkedIn"></picture></a><a href="https://atillabasut.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch3-dark.svg"><img src="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch3-light.svg" width="24.9%" alt="Site"></picture></a><a href="https://atillabasut.com/assets/Atilla_Basut_CV_EN.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch4-dark.svg"><img src="https://raw.githubusercontent.com/atillab1/atillab1/main/assets/ch4-light.svg" width="24.9%" alt="CV"></picture></a></p>
 
 `atillabasut0@gmail.com`
 
-I'm a third-year computer engineering student at Erciyes University and I write C for STM32. In the 2025-26 season I coordinated the software unit of the ARFESA rocket team for TEKNOFEST: an STM32 flight computer with FreeRTOS and a Kalman filter. These days I'm going back to the basics without the HAL. CAN is next. I'm looking for an embedded software internship.
+I'm a third-year computer engineering student at Erciyes University and I write embedded C for STM32 microcontrollers. In the 2025–26 season I coordinated the software unit of the ARFESA rocket team for TEKNOFEST, working on an STM32 flight computer with FreeRTOS and a Kalman filter. I'm currently learning register-level programming and CAN, and I'm looking for an embedded software internship.
 
-**[stm32f407-custom-drivers](https://github.com/atillab1/stm32f407-custom-drivers)** · GPIO, ADC + DMA, interrupt UART, I2C LCD and software timer drivers for the STM32F4DISCOVERY, plus small timer, SPI, USB and low-power examples. CI builds the firmware on every push.
+**[stm32f407-custom-drivers](https://github.com/atillab1/stm32f407-custom-drivers)** · GPIO, ADC + DMA, interrupt-driven UART, I2C LCD and software timer drivers for the STM32F4DISCOVERY, with timer, SPI, USB and low-power examples.
 
-**[atillabasut.com](https://atillabasut.com/)** · My site is a circuit board. You can drive a rover around it.
-
-Not my code: [embedded-mcp](https://github.com/atillab1/embedded-mcp), [embedded-ai-workspace](https://github.com/atillab1/embedded-ai-workspace) and the drawings and LED code on this page were written by Claude. I set the idea and the scope.
-
-<details>
-<summary>How to decode the waveform</summary>
-
-<br>
-
-The line idles high. Each byte is ten bits: one low start bit, eight data bits with the least significant bit first, one high stop bit. The first frame:
-
-```
-start   data (LSB first)   stop
-  0     1 0 0 0 0 0 1 0     1
-
-1000 0010 reversed is 0100 0001 = 0x41 = 'A'
-```
-
-The last two bytes are CR and LF.
-
-</details>
+**[atillabasut.com](https://atillabasut.com/)** · Portfolio
